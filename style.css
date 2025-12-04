@@ -1,0 +1,15 @@
+.wrapper {
+}
+
+.img-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.img-list > li {
+    list-style: none;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 15rem;
+}
