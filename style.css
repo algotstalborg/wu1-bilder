@@ -1,15 +1,34 @@
 .wrapper {
+    max-width: 120ch;
+    margin-inline: auto;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 15rem;
 }
 
 .img-list {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap;    
     gap: 1rem;
+}
+
+.focus {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.focus > p {
+    width: 100%;
+    margin: 0;
+    margin-inline: auto;
+}
+
+.focus > img {
+    max-width: 100%;
+    margin-inline: auto;
 }
 
 .img-list > li {
     list-style: none;
-    flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: 15rem;
 }
